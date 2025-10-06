@@ -1,0 +1,45 @@
+{
+	"name": "create-front-2025-assets-claude-code-tdd",
+	"version": "1.0.0",
+	"description": "Setup Claude Code configuration for TDD workflow with Next.js, Storybook, and Playwright",
+	"main": "bin/index.js",
+	"bin": {
+		"create-front-2025-assets-claude-code-tdd": "./bin/index.js"
+	},
+	"type": "module",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": [
+		"claude",
+		"claude-code",
+		"tdd",
+		"nextjs",
+		"storybook",
+		"playwright",
+		"mcp",
+		"typescript",
+		"config",
+		"template",
+		"front-2025",
+		"assets"
+	],
+	"author": "SE Nishikawa",
+	"license": "MIT",
+	"engines": {
+		"node": ">=18.0.0"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/sei1225/create-front-2025-assets-claude-code-tdd.git"
+	},
+	"bugs": {
+		"url": "https://github.com/sei1225/create-front-2025-assets-claude-code-tdd/issues"
+	},
+	"homepage": "https://github.com/sei1225/create-front-2025-assets-claude-code-tdd#readme",
+	"files": [
+		"bin",
+		"templates",
+		"README.md"
+	]
+}
